@@ -105,18 +105,12 @@ export function paintTallybridgeCard(
 
   // 2. Partner Card Art + Brand Tint (mirrors CardArtLayers grayscale + --card-art-tint)
   if (!card.frozen) {
-    const artKey =
-      card.designStyle === 'silk'
-        ? '/cards/card-cobalt.png'
-        : isLight
-        ? '/cards/card-glass-light.png'
-        : '/cards/card-glass-dark.png';
+    const artKey = isLight ? '/cards/card-nb-light.jpg' : '/cards/card-nb-dark.jpg';
     const img =
-      loadedImages.get(artKey) ||
-      (card.backgroundImage ? loadedImages.get(card.backgroundImage) : undefined);
+      (card.backgroundImage ? loadedImages.get(card.backgroundImage) : undefined) ||
+      loadedImages.get(artKey);
 
     if (card.designStyle === 'ripple') {
-      // Mirrors .tb-card-art-ripple
       const rg = ctx.createRadialGradient(STAGE_CW * 0.78, STAGE_CH * 0.25, 4, STAGE_CW * 0.78, STAGE_CH * 0.25, 150);
       rg.addColorStop(0, `rgba(${br}, ${bg}, ${bb}, ${isLight ? 0.48 : 0.62})`);
       rg.addColorStop(0.55, `rgba(${br}, ${bg}, ${bb}, ${isLight ? 0.16 : 0.24})`);
@@ -140,10 +134,10 @@ export function paintTallybridgeCard(
       const scale = Math.max(STAGE_CW / iw, STAGE_CH / ih);
       const dw = iw * scale;
       const dh = ih * scale;
-      const dx = (STAGE_CW - dw) * (card.designStyle === 'silk' ? 0.3 : 0.5);
-      const dy = (STAGE_CH - dh) * 0.22;
+      const dx = (STAGE_CW - dw) * (card.designStyle === 'silk' ? 0.15 : 0.5);
+      const dy = (STAGE_CH - dh) * (card.designStyle === 'silk' ? 0.8 : 0.22);
       ctx.filter = 'grayscale(1) contrast(1.06)';
-      ctx.globalAlpha = isLight ? 0.88 : 0.92;
+      ctx.globalAlpha = isLight ? 0.90 : 0.92;
       ctx.drawImage(img, dx, dy, dw, dh);
       ctx.restore();
     } else {

@@ -743,23 +743,26 @@ export function DSGlassGreetingBar({
 export type CardFinishPattern = 'spheres' | 'silk' | 'ripple' | 'mist';
 export type CardDesignStyle = 'spheres' | 'ripple' | 'silk';
 
-export function resolveBrandCardArtwork(_brand: string, mode: 'Light' | 'Dark'): string {
-  return mode === 'Light' ? '/cards/card-glass-light.png' : '/cards/card-glass-dark.png';
+export function resolveBrandCardArtwork(
+  _brand: string,
+  mode: 'Light' | 'Dark',
+  _variant: 'debit' | 'pot' | 'virtual' = 'debit'
+): string {
+  return mode === 'Light' ? '/cards/card-nb-light.jpg' : '/cards/card-nb-dark.jpg';
 }
 
 export function CardArtLayers({
   designStyle = 'spheres',
   lightSurface = false,
+  backgroundImage,
 }: {
   designStyle?: CardDesignStyle;
   lightSurface?: boolean;
+  backgroundImage?: string;
 }) {
   const baseImg =
-    designStyle === 'silk'
-      ? '/cards/card-cobalt.png'
-      : lightSurface
-      ? '/cards/card-glass-light.png'
-      : '/cards/card-glass-dark.png';
+    backgroundImage ??
+    (lightSurface ? '/cards/card-nb-light.jpg' : '/cards/card-nb-dark.jpg');
 
   return (
     <>
@@ -1014,7 +1017,23 @@ export function DSCardCarousel({
 
   // Repaint card textures whenever cards, brand theme, or light/dark mode change
   useEffect(() => {
-    repaintTextures();
+    let loadedAnyNew = false;
+    cards.forEach((c) => {
+      if (!c.backgroundImage || loadedImagesRef.current.has(c.backgroundImage)) return;
+      loadedAnyNew = true;
+      const url = c.backgroundImage;
+      const img = new Image();
+      img.onload = () => {
+        loadedImagesRef.current.set(url, img);
+        repaintTextures();
+      };
+      img.src = url;
+    });
+    if (!loadedAnyNew) {
+      repaintTextures();
+    } else {
+      repaintTextures();
+    }
   }, [cards, repaintTextures]);
 
   const spinToDelta = useCallback(

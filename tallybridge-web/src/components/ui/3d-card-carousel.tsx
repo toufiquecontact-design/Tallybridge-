@@ -20,6 +20,7 @@ export interface Tallybridge3DCardItem {
   state: CardLifecycleState;
   lightSurface?: boolean;
   designStyle?: CardDesignStyle;
+  backgroundImage?: string;
 }
 
 export interface Tallybridge3DCardCarouselProps {
@@ -362,6 +363,7 @@ export function Tallybridge3DCardCarousel({
                             <CardArtLayers
                               designStyle={details.designStyle ?? 'spheres'}
                               lightSurface={isLight}
+                              backgroundImage={details.backgroundImage}
                             />
                           )}
 
@@ -510,6 +512,7 @@ export function Tallybridge3DCardCarousel({
                             <CardArtLayers
                               designStyle={details.designStyle ?? 'spheres'}
                               lightSurface={isLight}
+                              backgroundImage={details.backgroundImage}
                             />
                           </div>
                         )}

@@ -462,7 +462,7 @@ export function MobileAppSimulator({
                               network: 'VISA',
                               tone: 'brand',
                               frozen: cardState !== 'active',
-                              backgroundImage: brandArt,
+                              backgroundImage: resolveBrandCardArtwork(brand, colorMode, 'debit'),
                               lightSurface: isLight,
                               designStyle: 'spheres',
                               onClick: () => setTab('cards'),
@@ -476,7 +476,7 @@ export function MobileAppSimulator({
                               expiry: 'INSTANT',
                               network: 'MC',
                               tone: 'obsidian',
-                              backgroundImage: brandArt,
+                              backgroundImage: resolveBrandCardArtwork(brand, colorMode, 'pot'),
                               lightSurface: isLight,
                               designStyle: 'ripple',
                               onClick: () => setTab('pots'),
@@ -490,7 +490,7 @@ export function MobileAppSimulator({
                               network: 'VISA',
                               tone: 'slate',
                               frozen: cardState !== 'active',
-                              backgroundImage: brandArt,
+                              backgroundImage: resolveBrandCardArtwork(brand, colorMode, 'virtual'),
                               lightSurface: isLight,
                               designStyle: 'silk',
                               onClick: () => setTab('cards'),
@@ -663,6 +663,7 @@ export function MobileAppSimulator({
                           state: cardState,
                           lightSurface: colorMode === 'Light',
                           designStyle: 'spheres',
+                          backgroundImage: resolveBrandCardArtwork(brand, colorMode, 'debit'),
                         },
                         {
                           id: 'online-virtual',
@@ -678,6 +679,7 @@ export function MobileAppSimulator({
                           state: cardState,
                           lightSurface: colorMode === 'Light',
                           designStyle: 'silk',
+                          backgroundImage: resolveBrandCardArtwork(brand, colorMode, 'virtual'),
                         },
                         {
                           id: 'travel-reserve',
@@ -693,6 +695,7 @@ export function MobileAppSimulator({
                           state: cardState,
                           lightSurface: colorMode === 'Light',
                           designStyle: 'ripple',
+                          backgroundImage: resolveBrandCardArtwork(brand, colorMode, 'pot'),
                         },
                       ]}
                     />
