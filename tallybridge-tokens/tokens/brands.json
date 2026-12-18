@@ -1,0 +1,211 @@
+[
+  {
+    "name": "brand/main-light",
+    "type": "COLOR",
+    "desc": "Primary interactive fill (Light)",
+    "values": {
+      "Platform": "{blue/500}",
+      "Harbourside FC": "{navy/900}",
+      "Unifold": "{yellow/400}",
+      "Shiftmates": "{blue/700}"
+    }
+  },
+  {
+    "name": "brand/hover-light",
+    "type": "COLOR",
+    "desc": "Primary interactive hover fill (Light)",
+    "values": {
+      "Platform": "{blue/600}",
+      "Harbourside FC": "{navy/800}",
+      "Unifold": "{yellow/500}",
+      "Shiftmates": "{blue/800}"
+    }
+  },
+  {
+    "name": "brand/pressed-light",
+    "type": "COLOR",
+    "desc": "Primary interactive pressed fill (Light)",
+    "values": {
+      "Platform": "{blue/700}",
+      "Harbourside FC": "{navy/700}",
+      "Unifold": "{yellow/600}",
+      "Shiftmates": "{blue/900}"
+    }
+  },
+  {
+    "name": "brand/text-on-main-light",
+    "type": "COLOR",
+    "desc": "Accessible text/icon on primary fill (Light)",
+    "values": {
+      "Platform": "{gray/0}",
+      "Harbourside FC": "{gray/0}",
+      "Unifold": "{gray/900}",
+      "Shiftmates": "{gray/0}"
+    }
+  },
+  {
+    "name": "brand/border-light",
+    "type": "COLOR",
+    "desc": "Accessible brand border &amp; focus ring &gt;= 3:1 (Light)",
+    "values": {
+      "Platform": "{blue/500}",
+      "Harbourside FC": "{navy/900}",
+      "Unifold": "{yellow/800}",
+      "Shiftmates": "{blue/700}"
+    }
+  },
+  {
+    "name": "brand/link-light",
+    "type": "COLOR",
+    "desc": "Accessible brand text &gt;= 4.5:1 (Light)",
+    "values": {
+      "Platform": "{blue/500}",
+      "Harbourside FC": "{navy/900}",
+      "Unifold": "{yellow/800}",
+      "Shiftmates": "{blue/700}"
+    }
+  },
+  {
+    "name": "brand/accent-light",
+    "type": "COLOR",
+    "desc": "Partner-tintable accent / active tab indicator (Light)",
+    "values": {
+      "Platform": "{blue/500}",
+      "Harbourside FC": "{gold/700}",
+      "Unifold": "{yellow/800}",
+      "Shiftmates": "{blue/700}"
+    }
+  },
+  {
+    "name": "brand/soft-bg-light",
+    "type": "COLOR",
+    "desc": "Soft brand surface tint (Light)",
+    "values": {
+      "Platform": "{blue/50}",
+      "Harbourside FC": "{navy/50}",
+      "Unifold": "{yellow/50}",
+      "Shiftmates": "{blue/50}"
+    }
+  },
+  {
+    "name": "brand/main-dark",
+    "type": "COLOR",
+    "desc": "Primary interactive fill (Dark)",
+    "values": {
+      "Platform": "{blue/300}",
+      "Harbourside FC": "{navy/600}",
+      "Unifold": "{yellow/400}",
+      "Shiftmates": "{blue/300}"
+    }
+  },
+  {
+    "name": "brand/hover-dark",
+    "type": "COLOR",
+    "desc": "Primary interactive hover fill (Dark)",
+    "values": {
+      "Platform": "{blue/200}",
+      "Harbourside FC": "{navy/500}",
+      "Unifold": "{yellow/300}",
+      "Shiftmates": "{blue/200}"
+    }
+  },
+  {
+    "name": "brand/pressed-dark",
+    "type": "COLOR",
+    "desc": "Primary interactive pressed fill (Dark)",
+    "values": {
+      "Platform": "{blue/100}",
+      "Harbourside FC": "{navy/400}",
+      "Unifold": "{yellow/200}",
+      "Shiftmates": "{blue/100}"
+    }
+  },
+  {
+    "name": "brand/text-on-main-dark",
+    "type": "COLOR",
+    "desc": "Accessible text/icon on primary fill (Dark)",
+    "values": {
+      "Platform": "{gray/900}",
+      "Harbourside FC": "{gray/0}",
+      "Unifold": "{gray/900}",
+      "Shiftmates": "{gray/900}"
+    }
+  },
+  {
+    "name": "brand/border-dark",
+    "type": "COLOR",
+    "desc": "Accessible brand border &amp; focus ring &gt;= 3:1 (Dark)",
+    "values": {
+      "Platform": "{blue/300}",
+      "Harbourside FC": "{navy/600}",
+      "Unifold": "{yellow/400}",
+      "Shiftmates": "{blue/300}"
+    }
+  },
+  {
+    "name": "brand/link-dark",
+    "type": "COLOR",
+    "desc": "Accessible brand text &gt;= 4.5:1 (Dark)",
+    "values": {
+      "Platform": "{blue/300}",
+      "Harbourside FC": "{navy/400}",
+      "Unifold": "{yellow/400}",
+      "Shiftmates": "{blue/300}"
+    }
+  },
+  {
+    "name": "brand/accent-dark",
+    "type": "COLOR",
+    "desc": "Partner-tintable accent / active tab indicator (Dark)",
+    "values": {
+      "Platform": "{blue/400}",
+      "Harbourside FC": "{gold/300}",
+      "Unifold": "{yellow/400}",
+      "Shiftmates": "{blue/300}"
+    }
+  },
+  {
+    "name": "brand/soft-bg-dark",
+    "type": "COLOR",
+    "desc": "Soft brand surface tint (Dark)",
+    "values": {
+      "Platform": "{blue/900}",
+      "Harbourside FC": "{navy/900}",
+      "Unifold": "{yellow/900}",
+      "Shiftmates": "{blue/900}"
+    }
+  },
+  {
+    "name": "brand/button-radius",
+    "type": "FLOAT",
+    "desc": "Corner radius preset for controls (sharp 4, soft 8, round 16)",
+    "values": {
+      "Platform": "{radius/8}",
+      "Harbourside FC": "{radius/4}",
+      "Unifold": "{radius/16}",
+      "Shiftmates": "{radius/8}"
+    }
+  },
+  {
+    "name": "brand/card-radius",
+    "type": "FLOAT",
+    "desc": "Corner radius preset for containers (sharp 8, soft 12, round 24)",
+    "values": {
+      "Platform": "{radius/12}",
+      "Harbourside FC": "{radius/8}",
+      "Unifold": "{radius/24}",
+      "Shiftmates": "{radius/12}"
+    }
+  },
+  {
+    "name": "brand/heading-font",
+    "type": "STRING",
+    "desc": "Heading-only font override (Display, H1-H3); body stays Inter",
+    "values": {
+      "Platform": "{font/inter}",
+      "Harbourside FC": "{font/space-grotesk}",
+      "Unifold": "{font/manrope}",
+      "Shiftmates": "{font/inter}"
+    }
+  }
+]

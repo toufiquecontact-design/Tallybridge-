@@ -1,0 +1,842 @@
+[
+  {
+    "name": "page/bg",
+    "type": "COLOR",
+    "desc": "Root page background behind all containers.",
+    "codeSyntax": {
+      "WEB": "var(--page-bg)",
+      "ANDROID": "pageBg",
+      "iOS": "Color.pageBg"
+    },
+    "values": {
+      "Light": "{gray/100}",
+      "Dark": "{gray/950}"
+    }
+  },
+  {
+    "name": "card/bg",
+    "type": "COLOR",
+    "desc": "Primary card, sheet, and list container surface.",
+    "codeSyntax": {
+      "WEB": "var(--card-bg)",
+      "ANDROID": "cardBg",
+      "iOS": "Color.cardBg"
+    },
+    "values": {
+      "Light": "{gray/0}",
+      "Dark": "{gray/900}"
+    }
+  },
+  {
+    "name": "popup/bg",
+    "type": "COLOR",
+    "desc": "Elevated modal, popover, and bottom sheet surface.",
+    "codeSyntax": {
+      "WEB": "var(--popup-bg)",
+      "ANDROID": "popupBg",
+      "iOS": "Color.popupBg"
+    },
+    "values": {
+      "Light": "{gray/0}",
+      "Dark": "{gray/800}"
+    }
+  },
+  {
+    "name": "input/bg",
+    "type": "COLOR",
+    "desc": "Recessed input well, search bar, or table header.",
+    "codeSyntax": {
+      "WEB": "var(--input-bg)",
+      "ANDROID": "inputBg",
+      "iOS": "Color.inputBg"
+    },
+    "values": {
+      "Light": "{gray/200}",
+      "Dark": "{gray/950}"
+    }
+  },
+  {
+    "name": "dark-box/bg",
+    "type": "COLOR",
+    "desc": "High-contrast surface for snackbars and tooltips.",
+    "codeSyntax": {
+      "WEB": "var(--dark-box-bg)",
+      "ANDROID": "darkBoxBg",
+      "iOS": "Color.darkBoxBg"
+    },
+    "values": {
+      "Light": "{gray/900}",
+      "Dark": "{gray/100}"
+    }
+  },
+  {
+    "name": "brand-tint/bg",
+    "type": "COLOR",
+    "desc": "Subtle brand-tinted promo banner or selected card fill.",
+    "codeSyntax": {
+      "WEB": "var(--brand-tint-bg)",
+      "ANDROID": "brandTintBg",
+      "iOS": "Color.brandTintBg"
+    },
+    "values": {
+      "Light": "{brand/soft-bg-light}",
+      "Dark": "{brand/soft-bg-dark}"
+    }
+  },
+  {
+    "name": "text/main",
+    "type": "COLOR",
+    "desc": "Primary headings, body copy, and monetary amounts.",
+    "codeSyntax": {
+      "WEB": "var(--text-main)",
+      "ANDROID": "textMain",
+      "iOS": "Color.textMain"
+    },
+    "values": {
+      "Light": "{gray/900}",
+      "Dark": "{gray/50}"
+    }
+  },
+  {
+    "name": "text/sub",
+    "type": "COLOR",
+    "desc": "Supporting descriptions and secondary metadata.",
+    "codeSyntax": {
+      "WEB": "var(--text-sub)",
+      "ANDROID": "textSub",
+      "iOS": "Color.textSub"
+    },
+    "values": {
+      "Light": "{gray/700}",
+      "Dark": "{gray/300}"
+    }
+  },
+  {
+    "name": "text/hint",
+    "type": "COLOR",
+    "desc": "Timestamps, hints, and captions (WCAG AA compliant).",
+    "codeSyntax": {
+      "WEB": "var(--text-hint)",
+      "ANDROID": "textHint",
+      "iOS": "Color.textHint"
+    },
+    "values": {
+      "Light": "{gray/600}",
+      "Dark": "{gray/400}"
+    }
+  },
+  {
+    "name": "text/disabled",
+    "type": "COLOR",
+    "desc": "Disabled control text (exempt from AA).",
+    "codeSyntax": {
+      "WEB": "var(--text-disabled)",
+      "ANDROID": "textDisabled",
+      "iOS": "Color.textDisabled"
+    },
+    "values": {
+      "Light": "{gray/400}",
+      "Dark": "{gray/600}"
+    }
+  },
+  {
+    "name": "text/on-dark",
+    "type": "COLOR",
+    "desc": "Text rendered on inverse surfaces.",
+    "codeSyntax": {
+      "WEB": "var(--text-on-dark)",
+      "ANDROID": "textOnDark",
+      "iOS": "Color.textOnDark"
+    },
+    "values": {
+      "Light": "{gray/0}",
+      "Dark": "{gray/900}"
+    }
+  },
+  {
+    "name": "text/brand",
+    "type": "COLOR",
+    "desc": "Brand-colored links and labels (AA safe per brand).",
+    "codeSyntax": {
+      "WEB": "var(--text-brand)",
+      "ANDROID": "textBrand",
+      "iOS": "Color.textBrand"
+    },
+    "values": {
+      "Light": "{brand/link-light}",
+      "Dark": "{brand/link-dark}"
+    }
+  },
+  {
+    "name": "border/light",
+    "type": "COLOR",
+    "desc": "Hairline dividers and subtle card strokes.",
+    "codeSyntax": {
+      "WEB": "var(--border-light)",
+      "ANDROID": "borderLight",
+      "iOS": "Color.borderLight"
+    },
+    "values": {
+      "Light": "{gray/200}",
+      "Dark": "{gray/800}"
+    }
+  },
+  {
+    "name": "border/input",
+    "type": "COLOR",
+    "desc": "Input field and checkbox outlines (&gt;= 3:1 contrast).",
+    "codeSyntax": {
+      "WEB": "var(--border-input)",
+      "ANDROID": "borderInput",
+      "iOS": "Color.borderInput"
+    },
+    "values": {
+      "Light": "{gray/500}",
+      "Dark": "{gray/500}"
+    }
+  },
+  {
+    "name": "border/strong",
+    "type": "COLOR",
+    "desc": "Selected cards and emphasized outlines.",
+    "codeSyntax": {
+      "WEB": "var(--border-strong)",
+      "ANDROID": "borderStrong",
+      "iOS": "Color.borderStrong"
+    },
+    "values": {
+      "Light": "{gray/700}",
+      "Dark": "{gray/300}"
+    }
+  },
+  {
+    "name": "border/focus",
+    "type": "COLOR",
+    "desc": "Keyboard/accessibility focus ring (brand-derived &gt;= 3:1).",
+    "codeSyntax": {
+      "WEB": "var(--border-focus)",
+      "ANDROID": "borderFocus",
+      "iOS": "Color.borderFocus"
+    },
+    "values": {
+      "Light": "{brand/border-light}",
+      "Dark": "{brand/border-dark}"
+    }
+  },
+  {
+    "name": "icon/main",
+    "type": "COLOR",
+    "desc": "Primary UI icons paired with primary text.",
+    "codeSyntax": {
+      "WEB": "var(--icon-main)",
+      "ANDROID": "iconMain",
+      "iOS": "Color.iconMain"
+    },
+    "values": {
+      "Light": "{gray/900}",
+      "Dark": "{gray/50}"
+    }
+  },
+  {
+    "name": "icon/hint",
+    "type": "COLOR",
+    "desc": "Secondary/utility icons.",
+    "codeSyntax": {
+      "WEB": "var(--icon-hint)",
+      "ANDROID": "iconHint",
+      "iOS": "Color.iconHint"
+    },
+    "values": {
+      "Light": "{gray/600}",
+      "Dark": "{gray/400}"
+    }
+  },
+  {
+    "name": "icon/brand",
+    "type": "COLOR",
+    "desc": "Active nav tab, deal highlight, and brand accent icons.",
+    "codeSyntax": {
+      "WEB": "var(--icon-brand)",
+      "ANDROID": "iconBrand",
+      "iOS": "Color.iconBrand"
+    },
+    "values": {
+      "Light": "{brand/accent-light}",
+      "Dark": "{brand/accent-dark}"
+    }
+  },
+  {
+    "name": "button/primary-bg",
+    "type": "COLOR",
+    "desc": "Primary CTA button background.",
+    "codeSyntax": {
+      "WEB": "var(--button-primary-bg)",
+      "ANDROID": "buttonPrimaryBg",
+      "iOS": "Color.buttonPrimaryBg"
+    },
+    "values": {
+      "Light": "{brand/main-light}",
+      "Dark": "{brand/main-dark}"
+    }
+  },
+  {
+    "name": "button/primary-hover",
+    "type": "COLOR",
+    "desc": "Primary CTA hover background.",
+    "codeSyntax": {
+      "WEB": "var(--button-primary-hover)",
+      "ANDROID": "buttonPrimaryHover",
+      "iOS": "Color.buttonPrimaryHover"
+    },
+    "values": {
+      "Light": "{brand/hover-light}",
+      "Dark": "{brand/hover-dark}"
+    }
+  },
+  {
+    "name": "button/primary-pressed",
+    "type": "COLOR",
+    "desc": "Primary CTA pressed background.",
+    "codeSyntax": {
+      "WEB": "var(--button-primary-pressed)",
+      "ANDROID": "buttonPrimaryPressed",
+      "iOS": "Color.buttonPrimaryPressed"
+    },
+    "values": {
+      "Light": "{brand/pressed-light}",
+      "Dark": "{brand/pressed-dark}"
+    }
+  },
+  {
+    "name": "button/primary-text",
+    "type": "COLOR",
+    "desc": "Text and icons inside a primary CTA.",
+    "codeSyntax": {
+      "WEB": "var(--button-primary-text)",
+      "ANDROID": "buttonPrimaryText",
+      "iOS": "Color.buttonPrimaryText"
+    },
+    "values": {
+      "Light": "{brand/text-on-main-light}",
+      "Dark": "{brand/text-on-main-dark}"
+    }
+  },
+  {
+    "name": "button/primary-border",
+    "type": "COLOR",
+    "desc": "Accessible outline when primary fill contrast &lt; 3:1 (e.g. Unifold).",
+    "codeSyntax": {
+      "WEB": "var(--button-primary-border)",
+      "ANDROID": "buttonPrimaryBorder",
+      "iOS": "Color.buttonPrimaryBorder"
+    },
+    "values": {
+      "Light": "{brand/border-light}",
+      "Dark": "{brand/border-dark}"
+    }
+  },
+  {
+    "name": "button/secondary-bg",
+    "type": "COLOR",
+    "desc": "Secondary button fill.",
+    "codeSyntax": {
+      "WEB": "var(--button-secondary-bg)",
+      "ANDROID": "buttonSecondaryBg",
+      "iOS": "Color.buttonSecondaryBg"
+    },
+    "values": {
+      "Light": "{gray/0}",
+      "Dark": "{gray/900}"
+    }
+  },
+  {
+    "name": "button/secondary-hover",
+    "type": "COLOR",
+    "desc": "Secondary button hover fill.",
+    "codeSyntax": {
+      "WEB": "var(--button-secondary-hover)",
+      "ANDROID": "buttonSecondaryHover",
+      "iOS": "Color.buttonSecondaryHover"
+    },
+    "values": {
+      "Light": "{gray/100}",
+      "Dark": "{gray/800}"
+    }
+  },
+  {
+    "name": "button/secondary-text",
+    "type": "COLOR",
+    "desc": "Secondary button label.",
+    "codeSyntax": {
+      "WEB": "var(--button-secondary-text)",
+      "ANDROID": "buttonSecondaryText",
+      "iOS": "Color.buttonSecondaryText"
+    },
+    "values": {
+      "Light": "{gray/900}",
+      "Dark": "{gray/50}"
+    }
+  },
+  {
+    "name": "button/secondary-border",
+    "type": "COLOR",
+    "desc": "Secondary button border (&gt;= 3:1).",
+    "codeSyntax": {
+      "WEB": "var(--button-secondary-border)",
+      "ANDROID": "buttonSecondaryBorder",
+      "iOS": "Color.buttonSecondaryBorder"
+    },
+    "values": {
+      "Light": "{gray/500}",
+      "Dark": "{gray/500}"
+    }
+  },
+  {
+    "name": "button/danger-bg",
+    "type": "COLOR",
+    "desc": "Destructive action fill (freeze/delete/cancel).",
+    "codeSyntax": {
+      "WEB": "var(--button-danger-bg)",
+      "ANDROID": "buttonDangerBg",
+      "iOS": "Color.buttonDangerBg"
+    },
+    "values": {
+      "Light": "{red/600}",
+      "Dark": "{red/400}"
+    }
+  },
+  {
+    "name": "button/danger-hover",
+    "type": "COLOR",
+    "desc": "Destructive action hover fill.",
+    "codeSyntax": {
+      "WEB": "var(--button-danger-hover)",
+      "ANDROID": "buttonDangerHover",
+      "iOS": "Color.buttonDangerHover"
+    },
+    "values": {
+      "Light": "{red/700}",
+      "Dark": "{red/300}"
+    }
+  },
+  {
+    "name": "button/danger-text",
+    "type": "COLOR",
+    "desc": "Label on destructive button.",
+    "codeSyntax": {
+      "WEB": "var(--button-danger-text)",
+      "ANDROID": "buttonDangerText",
+      "iOS": "Color.buttonDangerText"
+    },
+    "values": {
+      "Light": "{gray/0}",
+      "Dark": "{gray/900}"
+    }
+  },
+  {
+    "name": "button/disabled-bg",
+    "type": "COLOR",
+    "desc": "Disabled button/input background.",
+    "codeSyntax": {
+      "WEB": "var(--button-disabled-bg)",
+      "ANDROID": "buttonDisabledBg",
+      "iOS": "Color.buttonDisabledBg"
+    },
+    "values": {
+      "Light": "{gray/200}",
+      "Dark": "{gray/800}"
+    }
+  },
+  {
+    "name": "button/disabled-text",
+    "type": "COLOR",
+    "desc": "Disabled button/input label.",
+    "codeSyntax": {
+      "WEB": "var(--button-disabled-text)",
+      "ANDROID": "buttonDisabledText",
+      "iOS": "Color.buttonDisabledText"
+    },
+    "values": {
+      "Light": "{gray/400}",
+      "Dark": "{gray/600}"
+    }
+  },
+  {
+    "name": "status/success-bg",
+    "type": "COLOR",
+    "desc": "Success banner or toast fill.",
+    "codeSyntax": {
+      "WEB": "var(--status-success-bg)",
+      "ANDROID": "statusSuccessBg",
+      "iOS": "Color.statusSuccessBg"
+    },
+    "values": {
+      "Light": "{green/50}",
+      "Dark": "{green/900}"
+    }
+  },
+  {
+    "name": "status/success-border",
+    "type": "COLOR",
+    "desc": "Success banner outline.",
+    "codeSyntax": {
+      "WEB": "var(--status-success-border)",
+      "ANDROID": "statusSuccessBorder",
+      "iOS": "Color.statusSuccessBorder"
+    },
+    "values": {
+      "Light": "{green/300}",
+      "Dark": "{green/700}"
+    }
+  },
+  {
+    "name": "status/success-text",
+    "type": "COLOR",
+    "desc": "Success text (&gt;= 4.5:1).",
+    "codeSyntax": {
+      "WEB": "var(--status-success-text)",
+      "ANDROID": "statusSuccessText",
+      "iOS": "Color.statusSuccessText"
+    },
+    "values": {
+      "Light": "{green/800}",
+      "Dark": "{green/300}"
+    }
+  },
+  {
+    "name": "status/success-icon",
+    "type": "COLOR",
+    "desc": "Success icon (&gt;= 3:1).",
+    "codeSyntax": {
+      "WEB": "var(--status-success-icon)",
+      "ANDROID": "statusSuccessIcon",
+      "iOS": "Color.statusSuccessIcon"
+    },
+    "values": {
+      "Light": "{green/700}",
+      "Dark": "{green/500}"
+    }
+  },
+  {
+    "name": "status/warning-bg",
+    "type": "COLOR",
+    "desc": "Warning banner fill.",
+    "codeSyntax": {
+      "WEB": "var(--status-warning-bg)",
+      "ANDROID": "statusWarningBg",
+      "iOS": "Color.statusWarningBg"
+    },
+    "values": {
+      "Light": "{amber/50}",
+      "Dark": "{amber/900}"
+    }
+  },
+  {
+    "name": "status/warning-border",
+    "type": "COLOR",
+    "desc": "Warning banner outline.",
+    "codeSyntax": {
+      "WEB": "var(--status-warning-border)",
+      "ANDROID": "statusWarningBorder",
+      "iOS": "Color.statusWarningBorder"
+    },
+    "values": {
+      "Light": "{amber/300}",
+      "Dark": "{amber/700}"
+    }
+  },
+  {
+    "name": "status/warning-text",
+    "type": "COLOR",
+    "desc": "Warning text (&gt;= 4.5:1).",
+    "codeSyntax": {
+      "WEB": "var(--status-warning-text)",
+      "ANDROID": "statusWarningText",
+      "iOS": "Color.statusWarningText"
+    },
+    "values": {
+      "Light": "{amber/800}",
+      "Dark": "{amber/300}"
+    }
+  },
+  {
+    "name": "status/warning-icon",
+    "type": "COLOR",
+    "desc": "Warning icon (&gt;= 3:1).",
+    "codeSyntax": {
+      "WEB": "var(--status-warning-icon)",
+      "ANDROID": "statusWarningIcon",
+      "iOS": "Color.statusWarningIcon"
+    },
+    "values": {
+      "Light": "{amber/700}",
+      "Dark": "{amber/500}"
+    }
+  },
+  {
+    "name": "status/error-bg",
+    "type": "COLOR",
+    "desc": "Error banner fill.",
+    "codeSyntax": {
+      "WEB": "var(--status-error-bg)",
+      "ANDROID": "statusErrorBg",
+      "iOS": "Color.statusErrorBg"
+    },
+    "values": {
+      "Light": "{red/50}",
+      "Dark": "{red/900}"
+    }
+  },
+  {
+    "name": "status/error-border",
+    "type": "COLOR",
+    "desc": "Error banner outline.",
+    "codeSyntax": {
+      "WEB": "var(--status-error-border)",
+      "ANDROID": "statusErrorBorder",
+      "iOS": "Color.statusErrorBorder"
+    },
+    "values": {
+      "Light": "{red/300}",
+      "Dark": "{red/700}"
+    }
+  },
+  {
+    "name": "status/error-text",
+    "type": "COLOR",
+    "desc": "Error text (&gt;= 4.5:1).",
+    "codeSyntax": {
+      "WEB": "var(--status-error-text)",
+      "ANDROID": "statusErrorText",
+      "iOS": "Color.statusErrorText"
+    },
+    "values": {
+      "Light": "{red/600}",
+      "Dark": "{red/300}"
+    }
+  },
+  {
+    "name": "status/error-icon",
+    "type": "COLOR",
+    "desc": "Error icon (&gt;= 3:1).",
+    "codeSyntax": {
+      "WEB": "var(--status-error-icon)",
+      "ANDROID": "statusErrorIcon",
+      "iOS": "Color.statusErrorIcon"
+    },
+    "values": {
+      "Light": "{red/500}",
+      "Dark": "{red/500}"
+    }
+  },
+  {
+    "name": "status/info-bg",
+    "type": "COLOR",
+    "desc": "Info banner fill.",
+    "codeSyntax": {
+      "WEB": "var(--status-info-bg)",
+      "ANDROID": "statusInfoBg",
+      "iOS": "Color.statusInfoBg"
+    },
+    "values": {
+      "Light": "{blue/50}",
+      "Dark": "{blue/900}"
+    }
+  },
+  {
+    "name": "status/info-border",
+    "type": "COLOR",
+    "desc": "Info banner outline.",
+    "codeSyntax": {
+      "WEB": "var(--status-info-border)",
+      "ANDROID": "statusInfoBorder",
+      "iOS": "Color.statusInfoBorder"
+    },
+    "values": {
+      "Light": "{blue/300}",
+      "Dark": "{blue/700}"
+    }
+  },
+  {
+    "name": "status/info-text",
+    "type": "COLOR",
+    "desc": "Info text (&gt;= 4.5:1).",
+    "codeSyntax": {
+      "WEB": "var(--status-info-text)",
+      "ANDROID": "statusInfoText",
+      "iOS": "Color.statusInfoText"
+    },
+    "values": {
+      "Light": "{blue/500}",
+      "Dark": "{blue/300}"
+    }
+  },
+  {
+    "name": "status/info-icon",
+    "type": "COLOR",
+    "desc": "Info icon (&gt;= 3:1).",
+    "codeSyntax": {
+      "WEB": "var(--status-info-icon)",
+      "ANDROID": "statusInfoIcon",
+      "iOS": "Color.statusInfoIcon"
+    },
+    "values": {
+      "Light": "{blue/500}",
+      "Dark": "{blue/400}"
+    }
+  },
+  {
+    "name": "bank-card/bg",
+    "type": "COLOR",
+    "desc": "Active virtual card surface (brand-themed).",
+    "codeSyntax": {
+      "WEB": "var(--bank-card-bg)",
+      "ANDROID": "bankCardBg",
+      "iOS": "Color.bankCardBg"
+    },
+    "values": {
+      "Light": "{brand/main-light}",
+      "Dark": "{brand/main-dark}"
+    }
+  },
+  {
+    "name": "bank-card/text",
+    "type": "COLOR",
+    "desc": "Text on active virtual card surface.",
+    "codeSyntax": {
+      "WEB": "var(--bank-card-text)",
+      "ANDROID": "bankCardText",
+      "iOS": "Color.bankCardText"
+    },
+    "values": {
+      "Light": "{brand/text-on-main-light}",
+      "Dark": "{brand/text-on-main-dark}"
+    }
+  },
+  {
+    "name": "bank-card/frozen-bg",
+    "type": "COLOR",
+    "desc": "Locked frozen-card surface (never brand-colored for safety).",
+    "codeSyntax": {
+      "WEB": "var(--bank-card-frozen-bg)",
+      "ANDROID": "bankCardFrozenBg",
+      "iOS": "Color.bankCardFrozenBg"
+    },
+    "values": {
+      "Light": "{gray/300}",
+      "Dark": "{gray/700}"
+    }
+  },
+  {
+    "name": "bank-card/frozen-text",
+    "type": "COLOR",
+    "desc": "Text on frozen virtual card.",
+    "codeSyntax": {
+      "WEB": "var(--bank-card-frozen-text)",
+      "ANDROID": "bankCardFrozenText",
+      "iOS": "Color.bankCardFrozenText"
+    },
+    "values": {
+      "Light": "{gray/700}",
+      "Dark": "{gray/200}"
+    }
+  },
+  {
+    "name": "money/plus",
+    "type": "COLOR",
+    "desc": "Credit / cashback / savings amount text.",
+    "codeSyntax": {
+      "WEB": "var(--money-plus)",
+      "ANDROID": "moneyPlus",
+      "iOS": "Color.moneyPlus"
+    },
+    "values": {
+      "Light": "{green/700}",
+      "Dark": "{green/400}"
+    }
+  },
+  {
+    "name": "money/minus",
+    "type": "COLOR",
+    "desc": "Debit / overdue / fee amount text.",
+    "codeSyntax": {
+      "WEB": "var(--money-minus)",
+      "ANDROID": "moneyMinus",
+      "iOS": "Color.moneyMinus"
+    },
+    "values": {
+      "Light": "{red/600}",
+      "Dark": "{red/400}"
+    }
+  },
+  {
+    "name": "border/dark-card",
+    "type": "COLOR",
+    "desc": "Elevated container edge: subtle border in light mode, crisp hairline border in dark mode where shadows flatten.",
+    "codeSyntax": {
+      "WEB": "var(--border-dark-card)",
+      "ANDROID": "borderDarkCard",
+      "iOS": "Color.borderDarkCard"
+    },
+    "values": {
+      "Light": "{gray/200}",
+      "Dark": "{gray/700}"
+    }
+  },
+  {
+    "name": "icon/security-locked",
+    "type": "COLOR",
+    "desc": "LOCKED: Security, lock, and payment network icons (never partner-recolored).",
+    "codeSyntax": {
+      "WEB": "var(--icon-security-locked)",
+      "ANDROID": "iconSecurityLocked",
+      "iOS": "Color.iconSecurityLocked"
+    },
+    "values": {
+      "Light": "{gray/800}",
+      "Dark": "{gray/100}"
+    }
+  },
+  {
+    "name": "legal/bg",
+    "type": "COLOR",
+    "desc": "LOCKED: FSCS / e-money safeguarding notice background (cannot be restyled by partners).",
+    "codeSyntax": {
+      "WEB": "var(--legal-bg)",
+      "ANDROID": "legalBg",
+      "iOS": "Color.legalBg"
+    },
+    "values": {
+      "Light": "{gray/100}",
+      "Dark": "{gray/900}"
+    }
+  },
+  {
+    "name": "legal/border",
+    "type": "COLOR",
+    "desc": "LOCKED: Regulatory notice border (cannot be restyled by partners).",
+    "codeSyntax": {
+      "WEB": "var(--legal-border)",
+      "ANDROID": "legalBorder",
+      "iOS": "Color.legalBorder"
+    },
+    "values": {
+      "Light": "{gray/300}",
+      "Dark": "{gray/700}"
+    }
+  },
+  {
+    "name": "legal/text",
+    "type": "COLOR",
+    "desc": "LOCKED: FSCS, fees, and complaints copy (&gt;= 7:1 contrast, cannot be restyled by partners).",
+    "codeSyntax": {
+      "WEB": "var(--legal-text)",
+      "ANDROID": "legalText",
+      "iOS": "Color.legalText"
+    },
+    "values": {
+      "Light": "{gray/900}",
+      "Dark": "{gray/100}"
+    }
+  }
+]

@@ -1,0 +1,1397 @@
+[
+  {
+    "name": "padding/xs",
+    "type": "FLOAT",
+    "desc": "Tight control/chip padding.",
+    "codeSyntax": {
+      "WEB": "var(--padding-xs)",
+      "ANDROID": "paddingXs",
+      "iOS": "Tokens.paddingXs"
+    },
+    "values": {
+      "Mobile": "{space/8}",
+      "Tablet": "{space/8}",
+      "Desktop": "{space/8}"
+    }
+  },
+  {
+    "name": "padding/sm",
+    "type": "FLOAT",
+    "desc": "Input &amp; compact list row padding.",
+    "codeSyntax": {
+      "WEB": "var(--padding-sm)",
+      "ANDROID": "paddingSm",
+      "iOS": "Tokens.paddingSm"
+    },
+    "values": {
+      "Mobile": "{space/12}",
+      "Tablet": "{space/12}",
+      "Desktop": "{space/12}"
+    }
+  },
+  {
+    "name": "padding/md",
+    "type": "FLOAT",
+    "desc": "Default card padding.",
+    "codeSyntax": {
+      "WEB": "var(--padding-md)",
+      "ANDROID": "paddingMd",
+      "iOS": "Tokens.paddingMd"
+    },
+    "values": {
+      "Mobile": "{space/16}",
+      "Tablet": "{space/16}",
+      "Desktop": "{space/16}"
+    }
+  },
+  {
+    "name": "padding/lg",
+    "type": "FLOAT",
+    "desc": "Sheet &amp; hero card padding.",
+    "codeSyntax": {
+      "WEB": "var(--padding-lg)",
+      "ANDROID": "paddingLg",
+      "iOS": "Tokens.paddingLg"
+    },
+    "values": {
+      "Mobile": "{space/20}",
+      "Tablet": "{space/24}",
+      "Desktop": "{space/24}"
+    }
+  },
+  {
+    "name": "padding/xl",
+    "type": "FLOAT",
+    "desc": "Section container padding.",
+    "codeSyntax": {
+      "WEB": "var(--padding-xl)",
+      "ANDROID": "paddingXl",
+      "iOS": "Tokens.paddingXl"
+    },
+    "values": {
+      "Mobile": "{space/24}",
+      "Tablet": "{space/32}",
+      "Desktop": "{space/40}"
+    }
+  },
+  {
+    "name": "section-gap/xs",
+    "type": "FLOAT",
+    "desc": "Label-to-value gap.",
+    "codeSyntax": {
+      "WEB": "var(--section-gap-xs)",
+      "ANDROID": "sectionGapXs",
+      "iOS": "Tokens.sectionGapXs"
+    },
+    "values": {
+      "Mobile": "{space/4}",
+      "Tablet": "{space/4}",
+      "Desktop": "{space/4}"
+    }
+  },
+  {
+    "name": "section-gap/sm",
+    "type": "FLOAT",
+    "desc": "Related text line gap.",
+    "codeSyntax": {
+      "WEB": "var(--section-gap-sm)",
+      "ANDROID": "sectionGapSm",
+      "iOS": "Tokens.sectionGapSm"
+    },
+    "values": {
+      "Mobile": "{space/8}",
+      "Tablet": "{space/8}",
+      "Desktop": "{space/8}"
+    }
+  },
+  {
+    "name": "section-gap/md",
+    "type": "FLOAT",
+    "desc": "Standard vertical block gap.",
+    "codeSyntax": {
+      "WEB": "var(--section-gap-md)",
+      "ANDROID": "sectionGapMd",
+      "iOS": "Tokens.sectionGapMd"
+    },
+    "values": {
+      "Mobile": "{space/16}",
+      "Tablet": "{space/16}",
+      "Desktop": "{space/16}"
+    }
+  },
+  {
+    "name": "section-gap/lg",
+    "type": "FLOAT",
+    "desc": "Group-to-group gap.",
+    "codeSyntax": {
+      "WEB": "var(--section-gap-lg)",
+      "ANDROID": "sectionGapLg",
+      "iOS": "Tokens.sectionGapLg"
+    },
+    "values": {
+      "Mobile": "{space/24}",
+      "Tablet": "{space/24}",
+      "Desktop": "{space/24}"
+    }
+  },
+  {
+    "name": "section-gap/xl",
+    "type": "FLOAT",
+    "desc": "Major page section gap.",
+    "codeSyntax": {
+      "WEB": "var(--section-gap-xl)",
+      "ANDROID": "sectionGapXl",
+      "iOS": "Tokens.sectionGapXl"
+    },
+    "values": {
+      "Mobile": "{space/32}",
+      "Tablet": "{space/40}",
+      "Desktop": "{space/48}"
+    }
+  },
+  {
+    "name": "gap/xs",
+    "type": "FLOAT",
+    "desc": "Icon-to-label gap.",
+    "codeSyntax": {
+      "WEB": "var(--gap-xs)",
+      "ANDROID": "gapXs",
+      "iOS": "Tokens.gapXs"
+    },
+    "values": {
+      "Mobile": "{space/4}",
+      "Tablet": "{space/4}",
+      "Desktop": "{space/4}"
+    }
+  },
+  {
+    "name": "gap/sm",
+    "type": "FLOAT",
+    "desc": "Inline chip/tag gap.",
+    "codeSyntax": {
+      "WEB": "var(--gap-sm)",
+      "ANDROID": "gapSm",
+      "iOS": "Tokens.gapSm"
+    },
+    "values": {
+      "Mobile": "{space/8}",
+      "Tablet": "{space/8}",
+      "Desktop": "{space/8}"
+    }
+  },
+  {
+    "name": "gap/md",
+    "type": "FLOAT",
+    "desc": "Button row gap.",
+    "codeSyntax": {
+      "WEB": "var(--gap-md)",
+      "ANDROID": "gapMd",
+      "iOS": "Tokens.gapMd"
+    },
+    "values": {
+      "Mobile": "{space/12}",
+      "Tablet": "{space/12}",
+      "Desktop": "{space/12}"
+    }
+  },
+  {
+    "name": "gap/lg",
+    "type": "FLOAT",
+    "desc": "Card grid gap.",
+    "codeSyntax": {
+      "WEB": "var(--gap-lg)",
+      "ANDROID": "gapLg",
+      "iOS": "Tokens.gapLg"
+    },
+    "values": {
+      "Mobile": "{space/16}",
+      "Tablet": "{space/16}",
+      "Desktop": "{space/16}"
+    }
+  },
+  {
+    "name": "gap/xl",
+    "type": "FLOAT",
+    "desc": "Layout column/section gap.",
+    "codeSyntax": {
+      "WEB": "var(--gap-xl)",
+      "ANDROID": "gapXl",
+      "iOS": "Tokens.gapXl"
+    },
+    "values": {
+      "Mobile": "{space/20}",
+      "Tablet": "{space/24}",
+      "Desktop": "{space/24}"
+    }
+  },
+  {
+    "name": "button-height/sm",
+    "type": "FLOAT",
+    "desc": "Compact button height (wrapped in 48px touch target).",
+    "codeSyntax": {
+      "WEB": "var(--button-height-sm)",
+      "ANDROID": "buttonHeightSm",
+      "iOS": "Tokens.buttonHeightSm"
+    },
+    "values": {
+      "Mobile": "{size/40}",
+      "Tablet": "{size/40}",
+      "Desktop": "{size/40}"
+    }
+  },
+  {
+    "name": "button-height/md",
+    "type": "FLOAT",
+    "desc": "Default button/input height.",
+    "codeSyntax": {
+      "WEB": "var(--button-height-md)",
+      "ANDROID": "buttonHeightMd",
+      "iOS": "Tokens.buttonHeightMd"
+    },
+    "values": {
+      "Mobile": "{size/48}",
+      "Tablet": "{size/48}",
+      "Desktop": "{size/48}"
+    }
+  },
+  {
+    "name": "button-height/lg",
+    "type": "FLOAT",
+    "desc": "Primary checkout/CTA height.",
+    "codeSyntax": {
+      "WEB": "var(--button-height-lg)",
+      "ANDROID": "buttonHeightLg",
+      "iOS": "Tokens.buttonHeightLg"
+    },
+    "values": {
+      "Mobile": "{size/56}",
+      "Tablet": "{size/56}",
+      "Desktop": "{size/56}"
+    }
+  },
+  {
+    "name": "tap-area/min",
+    "type": "FLOAT",
+    "desc": "Locked minimum interactive touch target (iOS 44pt / Android 48dp).",
+    "codeSyntax": {
+      "WEB": "var(--tap-area-min)",
+      "ANDROID": "tapAreaMin",
+      "iOS": "Tokens.tapAreaMin"
+    },
+    "values": {
+      "Mobile": "{size/48}",
+      "Tablet": "{size/48}",
+      "Desktop": "{size/48}"
+    }
+  },
+  {
+    "name": "icon-size/sm",
+    "type": "FLOAT",
+    "desc": "Small inline icon.",
+    "codeSyntax": {
+      "WEB": "var(--icon-size-sm)",
+      "ANDROID": "iconSizeSm",
+      "iOS": "Tokens.iconSizeSm"
+    },
+    "values": {
+      "Mobile": "{size/16}",
+      "Tablet": "{size/16}",
+      "Desktop": "{size/16}"
+    }
+  },
+  {
+    "name": "icon-size/md",
+    "type": "FLOAT",
+    "desc": "Default UI icon.",
+    "codeSyntax": {
+      "WEB": "var(--icon-size-md)",
+      "ANDROID": "iconSizeMd",
+      "iOS": "Tokens.iconSizeMd"
+    },
+    "values": {
+      "Mobile": "{size/20}",
+      "Tablet": "{size/20}",
+      "Desktop": "{size/20}"
+    }
+  },
+  {
+    "name": "icon-size/lg",
+    "type": "FLOAT",
+    "desc": "Navigation / action icon.",
+    "codeSyntax": {
+      "WEB": "var(--icon-size-lg)",
+      "ANDROID": "iconSizeLg",
+      "iOS": "Tokens.iconSizeLg"
+    },
+    "values": {
+      "Mobile": "{size/24}",
+      "Tablet": "{size/24}",
+      "Desktop": "{size/24}"
+    }
+  },
+  {
+    "name": "icon-size/xl",
+    "type": "FLOAT",
+    "desc": "Feature / empty-state icon.",
+    "codeSyntax": {
+      "WEB": "var(--icon-size-xl)",
+      "ANDROID": "iconSizeXl",
+      "iOS": "Tokens.iconSizeXl"
+    },
+    "values": {
+      "Mobile": "{size/32}",
+      "Tablet": "{size/32}",
+      "Desktop": "{size/32}"
+    }
+  },
+  {
+    "name": "avatar-size/sm",
+    "type": "FLOAT",
+    "desc": "List avatar size.",
+    "codeSyntax": {
+      "WEB": "var(--avatar-size-sm)",
+      "ANDROID": "avatarSizeSm",
+      "iOS": "Tokens.avatarSizeSm"
+    },
+    "values": {
+      "Mobile": "{size/32}",
+      "Tablet": "{size/32}",
+      "Desktop": "{size/32}"
+    }
+  },
+  {
+    "name": "avatar-size/md",
+    "type": "FLOAT",
+    "desc": "Header avatar size.",
+    "codeSyntax": {
+      "WEB": "var(--avatar-size-md)",
+      "ANDROID": "avatarSizeMd",
+      "iOS": "Tokens.avatarSizeMd"
+    },
+    "values": {
+      "Mobile": "{size/40}",
+      "Tablet": "{size/40}",
+      "Desktop": "{size/40}"
+    }
+  },
+  {
+    "name": "avatar-size/lg",
+    "type": "FLOAT",
+    "desc": "Account card avatar size.",
+    "codeSyntax": {
+      "WEB": "var(--avatar-size-lg)",
+      "ANDROID": "avatarSizeLg",
+      "iOS": "Tokens.avatarSizeLg"
+    },
+    "values": {
+      "Mobile": "{size/56}",
+      "Tablet": "{size/56}",
+      "Desktop": "{size/56}"
+    }
+  },
+  {
+    "name": "avatar-size/xl",
+    "type": "FLOAT",
+    "desc": "Profile avatar size.",
+    "codeSyntax": {
+      "WEB": "var(--avatar-size-xl)",
+      "ANDROID": "avatarSizeXl",
+      "iOS": "Tokens.avatarSizeXl"
+    },
+    "values": {
+      "Mobile": "{size/80}",
+      "Tablet": "{size/80}",
+      "Desktop": "{size/80}"
+    }
+  },
+  {
+    "name": "radius/button",
+    "type": "FLOAT",
+    "desc": "Interactive control corner radius (follows Brand Theme).",
+    "codeSyntax": {
+      "WEB": "var(--radius-button)",
+      "ANDROID": "radiusButton",
+      "iOS": "Tokens.radiusButton"
+    },
+    "values": {
+      "Mobile": "{brand/button-radius}",
+      "Tablet": "{brand/button-radius}",
+      "Desktop": "{brand/button-radius}"
+    }
+  },
+  {
+    "name": "radius/card",
+    "type": "FLOAT",
+    "desc": "Card &amp; sheet corner radius (follows Brand Theme).",
+    "codeSyntax": {
+      "WEB": "var(--radius-card)",
+      "ANDROID": "radiusCard",
+      "iOS": "Tokens.radiusCard"
+    },
+    "values": {
+      "Mobile": "{brand/card-radius}",
+      "Tablet": "{brand/card-radius}",
+      "Desktop": "{brand/card-radius}"
+    }
+  },
+  {
+    "name": "radius/pill",
+    "type": "FLOAT",
+    "desc": "Locked pill radius for badges and chips.",
+    "codeSyntax": {
+      "WEB": "var(--radius-pill)",
+      "ANDROID": "radiusPill",
+      "iOS": "Tokens.radiusPill"
+    },
+    "values": {
+      "Mobile": "{radius/9999}",
+      "Tablet": "{radius/9999}",
+      "Desktop": "{radius/9999}"
+    }
+  },
+  {
+    "name": "radius/none",
+    "type": "FLOAT",
+    "desc": "Locked zero radius for full-bleed &amp; regulatory blocks.",
+    "codeSyntax": {
+      "WEB": "var(--radius-none)",
+      "ANDROID": "radiusNone",
+      "iOS": "Tokens.radiusNone"
+    },
+    "values": {
+      "Mobile": "{radius/0}",
+      "Tablet": "{radius/0}",
+      "Desktop": "{radius/0}"
+    }
+  },
+  {
+    "name": "stroke/thin",
+    "type": "FLOAT",
+    "desc": "Standard 1px divider and card border width.",
+    "codeSyntax": {
+      "WEB": "var(--stroke-thin)",
+      "ANDROID": "strokeThin",
+      "iOS": "Tokens.strokeThin"
+    },
+    "values": {
+      "Mobile": "{border/1}",
+      "Tablet": "{border/1}",
+      "Desktop": "{border/1}"
+    }
+  },
+  {
+    "name": "stroke/focus",
+    "type": "FLOAT",
+    "desc": "2px focus &amp; active selection ring width.",
+    "codeSyntax": {
+      "WEB": "var(--stroke-focus)",
+      "ANDROID": "strokeFocus",
+      "iOS": "Tokens.strokeFocus"
+    },
+    "values": {
+      "Mobile": "{border/2}",
+      "Tablet": "{border/2}",
+      "Desktop": "{border/2}"
+    }
+  },
+  {
+    "name": "font/body",
+    "type": "STRING",
+    "desc": "Body copy &amp; tabular figures font (locked to Inter for legibility).",
+    "codeSyntax": {
+      "WEB": "var(--font-body)",
+      "ANDROID": "fontBody",
+      "iOS": "Tokens.fontBody"
+    },
+    "values": {
+      "Mobile": "{font/inter}",
+      "Tablet": "{font/inter}",
+      "Desktop": "{font/inter}"
+    }
+  },
+  {
+    "name": "font/heading",
+    "type": "STRING",
+    "desc": "Display &amp; heading font (follows Brand Theme).",
+    "codeSyntax": {
+      "WEB": "var(--font-heading)",
+      "ANDROID": "fontHeading",
+      "iOS": "Tokens.fontHeading"
+    },
+    "values": {
+      "Mobile": "{brand/heading-font}",
+      "Tablet": "{brand/heading-font}",
+      "Desktop": "{brand/heading-font}"
+    }
+  },
+  {
+    "name": "text-size/display",
+    "type": "FLOAT",
+    "desc": "Fluid display size across breakpoints.",
+    "codeSyntax": {
+      "WEB": "var(--text-size-display)",
+      "ANDROID": "textSizeDisplay",
+      "iOS": "Tokens.textSizeDisplay"
+    },
+    "values": {
+      "Mobile": "{text/32}",
+      "Tablet": "{text/36}",
+      "Desktop": "{text/40}"
+    }
+  },
+  {
+    "name": "line-height/display",
+    "type": "FLOAT",
+    "desc": "Display line height.",
+    "codeSyntax": {
+      "WEB": "var(--line-height-display)",
+      "ANDROID": "lineHeightDisplay",
+      "iOS": "Tokens.lineHeightDisplay"
+    },
+    "values": {
+      "Mobile": "{line/40}",
+      "Tablet": "{line/44}",
+      "Desktop": "{line/48}"
+    }
+  },
+  {
+    "name": "font-weight/display",
+    "type": "FLOAT",
+    "desc": "Display font weight.",
+    "codeSyntax": {
+      "WEB": "var(--font-weight-display)",
+      "ANDROID": "fontWeightDisplay",
+      "iOS": "Tokens.fontWeightDisplay"
+    },
+    "values": {
+      "Mobile": "{weight/700}",
+      "Tablet": "{weight/700}",
+      "Desktop": "{weight/700}"
+    }
+  },
+  {
+    "name": "letter-spacing/display",
+    "type": "FLOAT",
+    "desc": "Display letter spacing.",
+    "codeSyntax": {
+      "WEB": "var(--letter-spacing-display)",
+      "ANDROID": "letterSpacingDisplay",
+      "iOS": "Tokens.letterSpacingDisplay"
+    },
+    "values": {
+      "Mobile": "{tracking/-2}",
+      "Tablet": "{tracking/-2}",
+      "Desktop": "{tracking/-2}"
+    }
+  },
+  {
+    "name": "text-size/h1",
+    "type": "FLOAT",
+    "desc": "Fluid H1 size across breakpoints.",
+    "codeSyntax": {
+      "WEB": "var(--text-size-h1)",
+      "ANDROID": "textSizeH1",
+      "iOS": "Tokens.textSizeH1"
+    },
+    "values": {
+      "Mobile": "{text/28}",
+      "Tablet": "{text/30}",
+      "Desktop": "{text/32}"
+    }
+  },
+  {
+    "name": "line-height/h1",
+    "type": "FLOAT",
+    "desc": "H1 line height.",
+    "codeSyntax": {
+      "WEB": "var(--line-height-h1)",
+      "ANDROID": "lineHeightH1",
+      "iOS": "Tokens.lineHeightH1"
+    },
+    "values": {
+      "Mobile": "{line/36}",
+      "Tablet": "{line/36}",
+      "Desktop": "{line/40}"
+    }
+  },
+  {
+    "name": "font-weight/h1",
+    "type": "FLOAT",
+    "desc": "H1 font weight.",
+    "codeSyntax": {
+      "WEB": "var(--font-weight-h1)",
+      "ANDROID": "fontWeightH1",
+      "iOS": "Tokens.fontWeightH1"
+    },
+    "values": {
+      "Mobile": "{weight/700}",
+      "Tablet": "{weight/700}",
+      "Desktop": "{weight/700}"
+    }
+  },
+  {
+    "name": "letter-spacing/h1",
+    "type": "FLOAT",
+    "desc": "H1 letter spacing.",
+    "codeSyntax": {
+      "WEB": "var(--letter-spacing-h1)",
+      "ANDROID": "letterSpacingH1",
+      "iOS": "Tokens.letterSpacingH1"
+    },
+    "values": {
+      "Mobile": "{tracking/-1}",
+      "Tablet": "{tracking/-1}",
+      "Desktop": "{tracking/-1}"
+    }
+  },
+  {
+    "name": "text-size/h2",
+    "type": "FLOAT",
+    "desc": "H2 size.",
+    "codeSyntax": {
+      "WEB": "var(--text-size-h2)",
+      "ANDROID": "textSizeH2",
+      "iOS": "Tokens.textSizeH2"
+    },
+    "values": {
+      "Mobile": "{text/24}",
+      "Tablet": "{text/28}",
+      "Desktop": "{text/28}"
+    }
+  },
+  {
+    "name": "line-height/h2",
+    "type": "FLOAT",
+    "desc": "H2 line height.",
+    "codeSyntax": {
+      "WEB": "var(--line-height-h2)",
+      "ANDROID": "lineHeightH2",
+      "iOS": "Tokens.lineHeightH2"
+    },
+    "values": {
+      "Mobile": "{line/32}",
+      "Tablet": "{line/36}",
+      "Desktop": "{line/36}"
+    }
+  },
+  {
+    "name": "font-weight/h2",
+    "type": "FLOAT",
+    "desc": "H2 font weight.",
+    "codeSyntax": {
+      "WEB": "var(--font-weight-h2)",
+      "ANDROID": "fontWeightH2",
+      "iOS": "Tokens.fontWeightH2"
+    },
+    "values": {
+      "Mobile": "{weight/700}",
+      "Tablet": "{weight/700}",
+      "Desktop": "{weight/700}"
+    }
+  },
+  {
+    "name": "letter-spacing/h2",
+    "type": "FLOAT",
+    "desc": "H2 letter spacing.",
+    "codeSyntax": {
+      "WEB": "var(--letter-spacing-h2)",
+      "ANDROID": "letterSpacingH2",
+      "iOS": "Tokens.letterSpacingH2"
+    },
+    "values": {
+      "Mobile": "{tracking/-1}",
+      "Tablet": "{tracking/-1}",
+      "Desktop": "{tracking/-1}"
+    }
+  },
+  {
+    "name": "text-size/h3",
+    "type": "FLOAT",
+    "desc": "H3 size.",
+    "codeSyntax": {
+      "WEB": "var(--text-size-h3)",
+      "ANDROID": "textSizeH3",
+      "iOS": "Tokens.textSizeH3"
+    },
+    "values": {
+      "Mobile": "{text/20}",
+      "Tablet": "{text/24}",
+      "Desktop": "{text/24}"
+    }
+  },
+  {
+    "name": "line-height/h3",
+    "type": "FLOAT",
+    "desc": "H3 line height.",
+    "codeSyntax": {
+      "WEB": "var(--line-height-h3)",
+      "ANDROID": "lineHeightH3",
+      "iOS": "Tokens.lineHeightH3"
+    },
+    "values": {
+      "Mobile": "{line/28}",
+      "Tablet": "{line/32}",
+      "Desktop": "{line/32}"
+    }
+  },
+  {
+    "name": "font-weight/h3",
+    "type": "FLOAT",
+    "desc": "H3 font weight.",
+    "codeSyntax": {
+      "WEB": "var(--font-weight-h3)",
+      "ANDROID": "fontWeightH3",
+      "iOS": "Tokens.fontWeightH3"
+    },
+    "values": {
+      "Mobile": "{weight/600}",
+      "Tablet": "{weight/600}",
+      "Desktop": "{weight/600}"
+    }
+  },
+  {
+    "name": "letter-spacing/h3",
+    "type": "FLOAT",
+    "desc": "H3 letter spacing.",
+    "codeSyntax": {
+      "WEB": "var(--letter-spacing-h3)",
+      "ANDROID": "letterSpacingH3",
+      "iOS": "Tokens.letterSpacingH3"
+    },
+    "values": {
+      "Mobile": "{tracking/0}",
+      "Tablet": "{tracking/0}",
+      "Desktop": "{tracking/0}"
+    }
+  },
+  {
+    "name": "text-size/title",
+    "type": "FLOAT",
+    "desc": "Card/sheet title size.",
+    "codeSyntax": {
+      "WEB": "var(--text-size-title)",
+      "ANDROID": "textSizeTitle",
+      "iOS": "Tokens.textSizeTitle"
+    },
+    "values": {
+      "Mobile": "{text/18}",
+      "Tablet": "{text/20}",
+      "Desktop": "{text/20}"
+    }
+  },
+  {
+    "name": "line-height/title",
+    "type": "FLOAT",
+    "desc": "Title line height.",
+    "codeSyntax": {
+      "WEB": "var(--line-height-title)",
+      "ANDROID": "lineHeightTitle",
+      "iOS": "Tokens.lineHeightTitle"
+    },
+    "values": {
+      "Mobile": "{line/28}",
+      "Tablet": "{line/28}",
+      "Desktop": "{line/28}"
+    }
+  },
+  {
+    "name": "font-weight/title",
+    "type": "FLOAT",
+    "desc": "Title font weight.",
+    "codeSyntax": {
+      "WEB": "var(--font-weight-title)",
+      "ANDROID": "fontWeightTitle",
+      "iOS": "Tokens.fontWeightTitle"
+    },
+    "values": {
+      "Mobile": "{weight/600}",
+      "Tablet": "{weight/600}",
+      "Desktop": "{weight/600}"
+    }
+  },
+  {
+    "name": "letter-spacing/title",
+    "type": "FLOAT",
+    "desc": "Title letter spacing.",
+    "codeSyntax": {
+      "WEB": "var(--letter-spacing-title)",
+      "ANDROID": "letterSpacingTitle",
+      "iOS": "Tokens.letterSpacingTitle"
+    },
+    "values": {
+      "Mobile": "{tracking/0}",
+      "Tablet": "{tracking/0}",
+      "Desktop": "{tracking/0}"
+    }
+  },
+  {
+    "name": "text-size/body-lg",
+    "type": "FLOAT",
+    "desc": "Large body copy.",
+    "codeSyntax": {
+      "WEB": "var(--text-size-body-lg)",
+      "ANDROID": "textSizeBodyLg",
+      "iOS": "Tokens.textSizeBodyLg"
+    },
+    "values": {
+      "Mobile": "{text/18}",
+      "Tablet": "{text/18}",
+      "Desktop": "{text/18}"
+    }
+  },
+  {
+    "name": "line-height/body-lg",
+    "type": "FLOAT",
+    "desc": "Large body line height.",
+    "codeSyntax": {
+      "WEB": "var(--line-height-body-lg)",
+      "ANDROID": "lineHeightBodyLg",
+      "iOS": "Tokens.lineHeightBodyLg"
+    },
+    "values": {
+      "Mobile": "{line/28}",
+      "Tablet": "{line/28}",
+      "Desktop": "{line/28}"
+    }
+  },
+  {
+    "name": "font-weight/body-lg",
+    "type": "FLOAT",
+    "desc": "Large body weight.",
+    "codeSyntax": {
+      "WEB": "var(--font-weight-body-lg)",
+      "ANDROID": "fontWeightBodyLg",
+      "iOS": "Tokens.fontWeightBodyLg"
+    },
+    "values": {
+      "Mobile": "{weight/400}",
+      "Tablet": "{weight/400}",
+      "Desktop": "{weight/400}"
+    }
+  },
+  {
+    "name": "letter-spacing/body-lg",
+    "type": "FLOAT",
+    "desc": "Large body tracking.",
+    "codeSyntax": {
+      "WEB": "var(--letter-spacing-body-lg)",
+      "ANDROID": "letterSpacingBodyLg",
+      "iOS": "Tokens.letterSpacingBodyLg"
+    },
+    "values": {
+      "Mobile": "{tracking/0}",
+      "Tablet": "{tracking/0}",
+      "Desktop": "{tracking/0}"
+    }
+  },
+  {
+    "name": "text-size/body-md",
+    "type": "FLOAT",
+    "desc": "Default body copy.",
+    "codeSyntax": {
+      "WEB": "var(--text-size-body-md)",
+      "ANDROID": "textSizeBodyMd",
+      "iOS": "Tokens.textSizeBodyMd"
+    },
+    "values": {
+      "Mobile": "{text/16}",
+      "Tablet": "{text/16}",
+      "Desktop": "{text/16}"
+    }
+  },
+  {
+    "name": "line-height/body-md",
+    "type": "FLOAT",
+    "desc": "Default body line height.",
+    "codeSyntax": {
+      "WEB": "var(--line-height-body-md)",
+      "ANDROID": "lineHeightBodyMd",
+      "iOS": "Tokens.lineHeightBodyMd"
+    },
+    "values": {
+      "Mobile": "{line/24}",
+      "Tablet": "{line/24}",
+      "Desktop": "{line/24}"
+    }
+  },
+  {
+    "name": "font-weight/body-md",
+    "type": "FLOAT",
+    "desc": "Default body weight.",
+    "codeSyntax": {
+      "WEB": "var(--font-weight-body-md)",
+      "ANDROID": "fontWeightBodyMd",
+      "iOS": "Tokens.fontWeightBodyMd"
+    },
+    "values": {
+      "Mobile": "{weight/400}",
+      "Tablet": "{weight/400}",
+      "Desktop": "{weight/400}"
+    }
+  },
+  {
+    "name": "letter-spacing/body-md",
+    "type": "FLOAT",
+    "desc": "Default body tracking.",
+    "codeSyntax": {
+      "WEB": "var(--letter-spacing-body-md)",
+      "ANDROID": "letterSpacingBodyMd",
+      "iOS": "Tokens.letterSpacingBodyMd"
+    },
+    "values": {
+      "Mobile": "{tracking/0}",
+      "Tablet": "{tracking/0}",
+      "Desktop": "{tracking/0}"
+    }
+  },
+  {
+    "name": "text-size/body-sm",
+    "type": "FLOAT",
+    "desc": "Compact body copy.",
+    "codeSyntax": {
+      "WEB": "var(--text-size-body-sm)",
+      "ANDROID": "textSizeBodySm",
+      "iOS": "Tokens.textSizeBodySm"
+    },
+    "values": {
+      "Mobile": "{text/14}",
+      "Tablet": "{text/14}",
+      "Desktop": "{text/14}"
+    }
+  },
+  {
+    "name": "line-height/body-sm",
+    "type": "FLOAT",
+    "desc": "Compact body line height.",
+    "codeSyntax": {
+      "WEB": "var(--line-height-body-sm)",
+      "ANDROID": "lineHeightBodySm",
+      "iOS": "Tokens.lineHeightBodySm"
+    },
+    "values": {
+      "Mobile": "{line/20}",
+      "Tablet": "{line/20}",
+      "Desktop": "{line/20}"
+    }
+  },
+  {
+    "name": "font-weight/body-sm",
+    "type": "FLOAT",
+    "desc": "Compact body weight.",
+    "codeSyntax": {
+      "WEB": "var(--font-weight-body-sm)",
+      "ANDROID": "fontWeightBodySm",
+      "iOS": "Tokens.fontWeightBodySm"
+    },
+    "values": {
+      "Mobile": "{weight/400}",
+      "Tablet": "{weight/400}",
+      "Desktop": "{weight/400}"
+    }
+  },
+  {
+    "name": "letter-spacing/body-sm",
+    "type": "FLOAT",
+    "desc": "Compact body tracking.",
+    "codeSyntax": {
+      "WEB": "var(--letter-spacing-body-sm)",
+      "ANDROID": "letterSpacingBodySm",
+      "iOS": "Tokens.letterSpacingBodySm"
+    },
+    "values": {
+      "Mobile": "{tracking/0}",
+      "Tablet": "{tracking/0}",
+      "Desktop": "{tracking/0}"
+    }
+  },
+  {
+    "name": "text-size/label",
+    "type": "FLOAT",
+    "desc": "Button &amp; input label size.",
+    "codeSyntax": {
+      "WEB": "var(--text-size-label)",
+      "ANDROID": "textSizeLabel",
+      "iOS": "Tokens.textSizeLabel"
+    },
+    "values": {
+      "Mobile": "{text/14}",
+      "Tablet": "{text/14}",
+      "Desktop": "{text/14}"
+    }
+  },
+  {
+    "name": "line-height/label",
+    "type": "FLOAT",
+    "desc": "Label line height.",
+    "codeSyntax": {
+      "WEB": "var(--line-height-label)",
+      "ANDROID": "lineHeightLabel",
+      "iOS": "Tokens.lineHeightLabel"
+    },
+    "values": {
+      "Mobile": "{line/20}",
+      "Tablet": "{line/20}",
+      "Desktop": "{line/20}"
+    }
+  },
+  {
+    "name": "font-weight/label",
+    "type": "FLOAT",
+    "desc": "Label weight.",
+    "codeSyntax": {
+      "WEB": "var(--font-weight-label)",
+      "ANDROID": "fontWeightLabel",
+      "iOS": "Tokens.fontWeightLabel"
+    },
+    "values": {
+      "Mobile": "{weight/500}",
+      "Tablet": "{weight/500}",
+      "Desktop": "{weight/500}"
+    }
+  },
+  {
+    "name": "letter-spacing/label",
+    "type": "FLOAT",
+    "desc": "Label tracking.",
+    "codeSyntax": {
+      "WEB": "var(--letter-spacing-label)",
+      "ANDROID": "letterSpacingLabel",
+      "iOS": "Tokens.letterSpacingLabel"
+    },
+    "values": {
+      "Mobile": "{tracking/0}",
+      "Tablet": "{tracking/0}",
+      "Desktop": "{tracking/0}"
+    }
+  },
+  {
+    "name": "text-size/caption",
+    "type": "FLOAT",
+    "desc": "Caption &amp; timestamp size.",
+    "codeSyntax": {
+      "WEB": "var(--text-size-caption)",
+      "ANDROID": "textSizeCaption",
+      "iOS": "Tokens.textSizeCaption"
+    },
+    "values": {
+      "Mobile": "{text/12}",
+      "Tablet": "{text/12}",
+      "Desktop": "{text/12}"
+    }
+  },
+  {
+    "name": "line-height/caption",
+    "type": "FLOAT",
+    "desc": "Caption line height.",
+    "codeSyntax": {
+      "WEB": "var(--line-height-caption)",
+      "ANDROID": "lineHeightCaption",
+      "iOS": "Tokens.lineHeightCaption"
+    },
+    "values": {
+      "Mobile": "{line/16}",
+      "Tablet": "{line/16}",
+      "Desktop": "{line/16}"
+    }
+  },
+  {
+    "name": "font-weight/caption",
+    "type": "FLOAT",
+    "desc": "Caption weight.",
+    "codeSyntax": {
+      "WEB": "var(--font-weight-caption)",
+      "ANDROID": "fontWeightCaption",
+      "iOS": "Tokens.fontWeightCaption"
+    },
+    "values": {
+      "Mobile": "{weight/400}",
+      "Tablet": "{weight/400}",
+      "Desktop": "{weight/400}"
+    }
+  },
+  {
+    "name": "letter-spacing/caption",
+    "type": "FLOAT",
+    "desc": "Caption tracking.",
+    "codeSyntax": {
+      "WEB": "var(--letter-spacing-caption)",
+      "ANDROID": "letterSpacingCaption",
+      "iOS": "Tokens.letterSpacingCaption"
+    },
+    "values": {
+      "Mobile": "{tracking/0}",
+      "Tablet": "{tracking/0}",
+      "Desktop": "{tracking/0}"
+    }
+  },
+  {
+    "name": "text-size/amount",
+    "type": "FLOAT",
+    "desc": "Currency / balance figure size.",
+    "codeSyntax": {
+      "WEB": "var(--text-size-amount)",
+      "ANDROID": "textSizeAmount",
+      "iOS": "Tokens.textSizeAmount"
+    },
+    "values": {
+      "Mobile": "{text/28}",
+      "Tablet": "{text/32}",
+      "Desktop": "{text/32}"
+    }
+  },
+  {
+    "name": "line-height/amount",
+    "type": "FLOAT",
+    "desc": "Amount line height.",
+    "codeSyntax": {
+      "WEB": "var(--line-height-amount)",
+      "ANDROID": "lineHeightAmount",
+      "iOS": "Tokens.lineHeightAmount"
+    },
+    "values": {
+      "Mobile": "{line/36}",
+      "Tablet": "{line/40}",
+      "Desktop": "{line/40}"
+    }
+  },
+  {
+    "name": "font-weight/amount",
+    "type": "FLOAT",
+    "desc": "Amount weight.",
+    "codeSyntax": {
+      "WEB": "var(--font-weight-amount)",
+      "ANDROID": "fontWeightAmount",
+      "iOS": "Tokens.fontWeightAmount"
+    },
+    "values": {
+      "Mobile": "{weight/600}",
+      "Tablet": "{weight/600}",
+      "Desktop": "{weight/600}"
+    }
+  },
+  {
+    "name": "letter-spacing/amount",
+    "type": "FLOAT",
+    "desc": "Amount tracking.",
+    "codeSyntax": {
+      "WEB": "var(--letter-spacing-amount)",
+      "ANDROID": "letterSpacingAmount",
+      "iOS": "Tokens.letterSpacingAmount"
+    },
+    "values": {
+      "Mobile": "{tracking/-1}",
+      "Tablet": "{tracking/-1}",
+      "Desktop": "{tracking/-1}"
+    }
+  },
+  {
+    "name": "text-size/overline",
+    "type": "FLOAT",
+    "desc": "Eyebrow &amp; regulatory overline size.",
+    "codeSyntax": {
+      "WEB": "var(--text-size-overline)",
+      "ANDROID": "textSizeOverline",
+      "iOS": "Tokens.textSizeOverline"
+    },
+    "values": {
+      "Mobile": "{text/12}",
+      "Tablet": "{text/12}",
+      "Desktop": "{text/12}"
+    }
+  },
+  {
+    "name": "line-height/overline",
+    "type": "FLOAT",
+    "desc": "Overline line height.",
+    "codeSyntax": {
+      "WEB": "var(--line-height-overline)",
+      "ANDROID": "lineHeightOverline",
+      "iOS": "Tokens.lineHeightOverline"
+    },
+    "values": {
+      "Mobile": "{line/16}",
+      "Tablet": "{line/16}",
+      "Desktop": "{line/16}"
+    }
+  },
+  {
+    "name": "font-weight/overline",
+    "type": "FLOAT",
+    "desc": "Overline weight.",
+    "codeSyntax": {
+      "WEB": "var(--font-weight-overline)",
+      "ANDROID": "fontWeightOverline",
+      "iOS": "Tokens.fontWeightOverline"
+    },
+    "values": {
+      "Mobile": "{weight/600}",
+      "Tablet": "{weight/600}",
+      "Desktop": "{weight/600}"
+    }
+  },
+  {
+    "name": "letter-spacing/overline",
+    "type": "FLOAT",
+    "desc": "Overline wide tracking.",
+    "codeSyntax": {
+      "WEB": "var(--letter-spacing-overline)",
+      "ANDROID": "letterSpacingOverline",
+      "iOS": "Tokens.letterSpacingOverline"
+    },
+    "values": {
+      "Mobile": "{tracking/2}",
+      "Tablet": "{tracking/2}",
+      "Desktop": "{tracking/2}"
+    }
+  },
+  {
+    "name": "grid/screen-width",
+    "type": "FLOAT",
+    "desc": "Canonical breakpoint artboard width.",
+    "codeSyntax": {
+      "WEB": "var(--grid-screen-width)",
+      "ANDROID": "gridScreenWidth",
+      "iOS": "Tokens.gridScreenWidth"
+    },
+    "values": {
+      "Mobile": "{screen-width/360}",
+      "Tablet": "{screen-width/768}",
+      "Desktop": "{screen-width/1440}"
+    }
+  },
+  {
+    "name": "grid/columns",
+    "type": "FLOAT",
+    "desc": "Layout grid column count per breakpoint.",
+    "codeSyntax": {
+      "WEB": "var(--grid-columns)",
+      "ANDROID": "gridColumns",
+      "iOS": "Tokens.gridColumns"
+    },
+    "values": {
+      "Mobile": "{columns/4}",
+      "Tablet": "{columns/6}",
+      "Desktop": "{columns/12}"
+    }
+  },
+  {
+    "name": "grid/margin",
+    "type": "FLOAT",
+    "desc": "Outer layout margin per breakpoint.",
+    "codeSyntax": {
+      "WEB": "var(--grid-margin)",
+      "ANDROID": "gridMargin",
+      "iOS": "Tokens.gridMargin"
+    },
+    "values": {
+      "Mobile": "{space/20}",
+      "Tablet": "{space/32}",
+      "Desktop": "{space/64}"
+    }
+  },
+  {
+    "name": "grid/gutter",
+    "type": "FLOAT",
+    "desc": "Column gutter per breakpoint.",
+    "codeSyntax": {
+      "WEB": "var(--grid-gutter)",
+      "ANDROID": "gridGutter",
+      "iOS": "Tokens.gridGutter"
+    },
+    "values": {
+      "Mobile": "{space/16}",
+      "Tablet": "{space/16}",
+      "Desktop": "{space/32}"
+    }
+  },
+  {
+    "name": "grid/column-width",
+    "type": "FLOAT",
+    "desc": "Target column width per breakpoint.",
+    "codeSyntax": {
+      "WEB": "var(--grid-column-width)",
+      "ANDROID": "gridColumnWidth",
+      "iOS": "Tokens.gridColumnWidth"
+    },
+    "values": {
+      "Mobile": 68,
+      "Tablet": 104,
+      "Desktop": 80
+    }
+  },
+  {
+    "name": "animation/fast",
+    "type": "FLOAT",
+    "desc": "Standard micro-interaction duration in ms (150ms; 0ms under reduced-motion).",
+    "codeSyntax": {
+      "WEB": "var(--animation-fast)",
+      "ANDROID": "animationFast",
+      "iOS": "Tokens.animationFast"
+    },
+    "values": {
+      "Mobile": "{speed/150}",
+      "Tablet": "{speed/150}",
+      "Desktop": "{speed/150}"
+    }
+  },
+  {
+    "name": "animation/sheet",
+    "type": "FLOAT",
+    "desc": "Bottom sheet and modal transition duration in ms (220ms; 0ms under reduced-motion).",
+    "codeSyntax": {
+      "WEB": "var(--animation-sheet)",
+      "ANDROID": "animationSheet",
+      "iOS": "Tokens.animationSheet"
+    },
+    "values": {
+      "Mobile": "{speed/220}",
+      "Tablet": "{speed/220}",
+      "Desktop": "{speed/220}"
+    }
+  },
+  {
+    "name": "animation/money-locked",
+    "type": "FLOAT",
+    "desc": "LOCKED: Money-movement and card-freeze confirmation flows permit zero custom partner motion.",
+    "codeSyntax": {
+      "WEB": "var(--animation-money-locked)",
+      "ANDROID": "animationMoneyLocked",
+      "iOS": "Tokens.animationMoneyLocked"
+    },
+    "values": {
+      "Mobile": "{speed/0}",
+      "Tablet": "{speed/0}",
+      "Desktop": "{speed/0}"
+    }
+  },
+  {
+    "name": "animation/curve",
+    "type": "STRING",
+    "desc": "Standard platform easing curve.",
+    "codeSyntax": {
+      "WEB": "var(--animation-curve)",
+      "ANDROID": "animationCurve",
+      "iOS": "Tokens.animationCurve"
+    },
+    "values": {
+      "Mobile": "{ease/standard}",
+      "Tablet": "{ease/standard}",
+      "Desktop": "{ease/standard}"
+    }
+  },
+  {
+    "name": "animation/curve-enter",
+    "type": "STRING",
+    "desc": "Entrance / sheet decelerate easing curve.",
+    "codeSyntax": {
+      "WEB": "var(--animation-curve-enter)",
+      "ANDROID": "animationCurveEnter",
+      "iOS": "Tokens.animationCurveEnter"
+    },
+    "values": {
+      "Mobile": "{ease/enter}",
+      "Tablet": "{ease/enter}",
+      "Desktop": "{ease/enter}"
+    }
+  }
+]

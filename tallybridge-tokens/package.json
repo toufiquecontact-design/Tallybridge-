@@ -1,0 +1,10 @@
+{
+  "name": "tallybridge-tokens",
+  "version": "1.0.0",
+  "description": "Tallybridge Brief F3 multi-brand token pipeline (Web CSS, Android XML, iOS Swift) with automated WCAG 2.2 AA contrast gate.",
+  "type": "module",
+  "scripts": {
+    "check:contrast": "node check-contrast.mjs",
+    "build": "node check-contrast.mjs && node build-tokens.mjs"
+  }
+}
