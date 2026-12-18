@@ -743,27 +743,50 @@ export function DSGlassGreetingBar({
 export type CardFinishPattern = 'spheres' | 'silk' | 'ripple' | 'mist';
 export type CardDesignStyle = 'spheres' | 'ripple' | 'silk';
 
-export function resolveBrandCardArtwork(_brand: string, mode: 'Light' | 'Dark'): string {
+export function resolveBrandCardArtwork(
+  brand: string,
+  mode: 'Light' | 'Dark',
+  variant: 'debit' | 'pot' | 'virtual' = 'debit'
+): string {
+  if (variant === 'pot') return '/cards/card-pot-vault.jpg';
+  if (variant === 'virtual') return '/cards/card-virtual-holo.jpg';
+  if (brand === 'Unifold') {
+    return mode === 'Light' ? '/cards/card-unifold-light.png' : '/cards/card-unifold-dark.png';
+  }
+  if (brand === 'Harbourside FC') {
+    return mode === 'Light' ? '/cards/card-harbourside-light.png' : '/cards/card-harbourside-dark.png';
+  }
+  if (brand === 'Shiftmates') {
+    return mode === 'Light' ? '/cards/card-shiftmates-light.png' : '/cards/card-shiftmates-dark.png';
+  }
+  if (brand === 'Custom') {
+    return mode === 'Light' ? '/cards/card-custom-studio.jpg' : '/cards/card-amber.png';
+  }
   return mode === 'Light' ? '/cards/card-glass-light.png' : '/cards/card-glass-dark.png';
 }
 
 export function CardArtLayers({
   designStyle = 'spheres',
   lightSurface = false,
+  backgroundImage,
 }: {
   designStyle?: CardDesignStyle;
   lightSurface?: boolean;
+  backgroundImage?: string;
 }) {
   const baseImg =
-    designStyle === 'silk'
-      ? '/cards/card-cobalt.png'
+    backgroundImage ??
+    (designStyle === 'silk'
+      ? '/cards/card-virtual-holo.jpg'
+      : designStyle === 'ripple'
+      ? '/cards/card-pot-vault.jpg'
       : lightSurface
       ? '/cards/card-glass-light.png'
-      : '/cards/card-glass-dark.png';
+      : '/cards/card-glass-dark.png');
 
   return (
     <>
-      {designStyle === 'ripple' ? (
+      {designStyle === 'ripple' && !backgroundImage ? (
         <div className="tb-card-art-ripple" aria-hidden="true" />
       ) : (
         <>
