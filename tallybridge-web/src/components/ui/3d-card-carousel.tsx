@@ -608,21 +608,47 @@ export function Tallybridge3DCardCarousel({
         </div>
       </div>
 
-      {/* Card switcher dots + status hint */}
-      {cardCount > 1 && (
-        <div
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            padding: '0 4px',
-            fontSize: 11,
-            color: 'var(--text-hint)',
-          }}
-        >
+      {/* Card switcher dots + Reveal/Hide action pill (outside preserve-3d for reliable first-click & keyboard access) */}
+      <div
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: 8,
+          padding: '0 4px',
+          fontSize: 11,
+          color: 'var(--text-hint)',
+        }}
+      >
+        <div style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
+          {cards[activeIdx] && cards[activeIdx].state === 'active' && (
+            <button
+              type="button"
+              aria-pressed={isStopped}
+              onClick={() => onToggleReveal(cards[activeIdx].id)}
+              style={{
+                border: '1px solid var(--button-primary-border)',
+                background: 'var(--button-primary-bg)',
+                color: 'var(--button-primary-text)',
+                borderRadius: 999,
+                padding: '4px 11px',
+                fontSize: 11,
+                fontWeight: 600,
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 5,
+                cursor: 'pointer',
+              }}
+            >
+              {isStopped ? <EyeOff size={13} /> : <Eye size={13} />}
+              {isStopped ? 'Hide' : 'Reveal'}
+            </button>
+          )}
           <span>
             {isStopped ? 'Card flipped · Tap to hide' : 'Tap card to flip · Tap below for next'}
           </span>
+        </div>
+        {cardCount > 1 && (
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
             {cards.map((c, idx) => (
               <button
@@ -642,8 +668,8 @@ export function Tallybridge3DCardCarousel({
               />
             ))}
           </div>
-        </div>
-      )}
+        )}
+      </div>
     </div>
   );
 }

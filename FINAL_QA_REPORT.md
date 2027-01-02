@@ -19,4 +19,4 @@
 | **`LT (€)` Localisation (`P1-6`)** | `?locale=lt-LT` on `Home` | **PASS** | `Sveiki,`, `Visi ›`, and `Siųsti / Taupyti / Užšaldyti / Dalintis` verified. |
 | **`Visual Design Wall` (`P2-1`)** | `?tab=visual` Card Freeze frames | **PASS** | `5 · Connection Failure` renders; no clipping on `Confirm Freeze` or `Card Frozen`. |
 | **`CoP: mismatch` Gate (`P2-6`)** | `Payments` → `CoP: mismatch` | **PASS** | `Send £45.00` disabled until risk checkbox is checked. |
-| **`Cards → Reveal` Direct Button (`P2-3`)** | `Cards` tab → direct click on `Reveal` | **FAIL (Deferred)** | Card body click flips & reveals PAN/CVV cleanly, but direct `Reveal` button click inside `preserve-3d` still focuses `Cards 3D stack` without flipping on first click. |
+| **`Cards → Reveal` Direct Button (`P2-3`)** | `Cards` tab → direct click on `Reveal` | **PASS** | Added dedicated `Reveal` / `Hide` action pill outside `preserve-3d` below the 3D stack; single direct click and keyboard (Tab + Enter/Space) flip and reveal PAN/CVV cleanly. |
