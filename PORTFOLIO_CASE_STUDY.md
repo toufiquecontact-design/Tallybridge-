@@ -100,7 +100,7 @@
 
 ## 13 · Impact & Business Outcomes
 *(Clearly separating verified implementation outcomes from post-launch hypotheses.)*
-- **Verified Shipped Outcomes:** `tsc -b && vite build` **PASS** (`1654` modules, `0` errors); **`0` console errors** across all 7 workspace views and 4 viewports (`1440px`, `768px`, `390px`, `375px`); **6/7** browser QA suites **PASS**; deployed live to `https://tallybridge-one.vercel.app/`.
+- **Verified Shipped Outcomes:** `tsc -b && vite build` **PASS** (`1654` modules, `0` errors); **`0` console errors** across all 7 workspace views and 4 viewports (`1440px`, `768px`, `390px`, `375px`); all **10/10** checks in [FINAL_QA_REPORT.md](./FINAL_QA_REPORT.md) **PASS**; deployed live to `https://tallybridge-one.vercel.app/`.
 - **Expected Business Hypotheses (To Measure Post-Launch):**
   - Higher mobile/tablet stakeholder task completion & lower mobile bounce rate.
   - Increased Partner Perk activation & Partner Studio custom-brand share/export reuse.
@@ -109,11 +109,11 @@
 ---
 
 ## 14 · Challenges & Trade-Offs
-- **Deferred `Cards → Reveal` Direct Click (`P2-3`):** Clicking the card body flips & reveals PAN/CVV reliably, whereas direct clicks on the `Reveal` button inside CSS `preserve-3d` still focus `Cards 3D stack` in automated testing. Decoupling the button from `preserve-3d` was intentionally deferred to avoid regressing the 3D card tilt physics.
+- **`Cards → Reveal` Direct Click (`P2-3`, Resolved in PR #2):** Direct clicks on the `Reveal` button inside CSS `preserve-3d` initially lost hit-testing focus to the 3D stack. Resolved in PR #2 (`task/TASK-20270102-01`) by placing a dedicated `Reveal` / `Hide` action pill outside `preserve-3d` immediately below the 3D card stack, preserving 3D tilt physics while enabling reliable first-click and keyboard flipping.
 - **Localisation Scope (`P1-6`):** Core chrome (`Sveiki,`, `Visi ›`, `Siųsti/Taupyti/Užšaldyti/Dalintis`) is localized in `lt-LT`, while sample partner-perk marketing copy remains English pending CMS integration.
 
 ---
 
 ## 15 · Learnings & What's Next
 - **Key Learning:** A design system only scales when governance boundaries (what partners can theme vs. what regulation locks) are enforced in tokens and verified across real edge cases, not just happy-path screens.
-- **Next Steps:** Decouple `Reveal` from `preserve-3d` in `3d-card-carousel.tsx`, add analytics instrumentation for `CoP: mismatch` & `Partner Perk` funnels, and connect live partner backend APIs.
+- **Next Steps:** Add analytics instrumentation for `CoP: mismatch` & `Partner Perk` funnels, and connect live partner backend APIs.
